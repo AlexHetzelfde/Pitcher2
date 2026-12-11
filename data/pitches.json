@@ -1,5 +1,80 @@
 {
-  "gegenereerdOp": "2026-12-10T09:33:34.077Z",
-  "aantalBerichtenTotaal": 159,
-  "topPitches": []
+  "gegenereerdOp": "2026-12-11T11:04:51.368Z",
+  "aantalBerichtenTotaal": 163,
+  "topPitches": [
+    {
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "categorie": "lokaal",
+      "titel": "N197 in Heemskerk op 17 december dicht voor herstel asfalt",
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N197_in_Heemskerk_op_17_december_dicht_voor_herstel_asfalt",
+      "samenvatting": "N197 in Heemskerk op 17 december dicht voor herstel asfalt Publicatiedatum: 10 december 2026 Laatst gewijzigd: 11 december 2026 0 reacties De Binnenduinrandweg (N197) in Heemskerk is op donderdag 17 december in beide richtingen afgesloten van 07.00 tot uiterlijk 18.00 uur. De provincie herstelt het asfalt, omdat er op sommige plekken ribbels in het wegdek zitten. De afsluiting is tussen de rotonde Rijksstraatweg en de rotonde Plesmanweg. Omleiding Het verkeer wordt omgeleid via de Starweg, Jan Ligthartstraat en Plesmanweg. De omleiding zorgt voor 5 tot 10 minuten extra reistijd en geldt voor auto’s, motoren, vrachtverkeer, landbouwverkeer en buslijn 74 van Connexxion. Het fietspad aan de noordkant van de weg blijft open voor fietsers en bromfietsers. Hulpdiensten kunnen langs de werkzaamheden rijden. Hoewel N197 voldoet aan de veiligheidsnormen, is toch besloten om de meest hinderlijke ribbels weg te frezen. Daardoor is het prettiger om op de weg te rijden. Omwonenden kunnen tijdens het werk geluid van machines horen. De provincie probeert de overlast zo beperkt mogelijk te houden. Meer informatie Vragen of opmerkingen? Neem contact op met het Servicepunt van de provincie Noord-Holland via 0800 0200 600 (gratis) of servicepunt@noord-holland.nl. Of kijk op de regionale Facebook-pagina van Zuid-Kennemerland. Delen op: Deel dit bericht op Facebook Deel dit bericht op X Deel dit bericht op LinkedIn Om te kunnen reageren moet u eerst inloggen.",
+      "gepubliceerdOp": "2026-12-10T15:59:13.000Z",
+      "opgehaaldOp": "2026-12-11T10:50:58.182Z",
+      "aiBeoordeling": {
+        "oppakbaar": "ja",
+        "gevolgenVoor": "automobilisten, motorrijders, vrachtverkeer, landbouwverkeer en reizigers van buslijn 74",
+        "gevolg": "Verkeer krijgt op donderdag 17 december 2026 tussen 07.00 en 18.00 uur te maken met een wegafsluiting op de N197 in Heemskerk en een omleiding via de Starweg, Jan Ligthartstraat en Plesmanweg, wat leidt tot 5 tot 10 minuten extra reistijd.",
+        "invalshoek": "Wat betekent dit voor weggebruikers en busreizigers op de N197: zij krijgen op 17 december te maken met een tijdelijke afsluiting en 5 tot 10 minuten extra reistijd door asfalteringswerkzaamheden.",
+        "onderbouwing": "De N197 is op 17 december in beide richtingen dicht voor asfaltreparaties, waardoor verkeer wordt omgeleid en 5 tot 10 minuten extra reistijd oploopt. Hoewel Heemskerk net buiten de Zaanstreek ligt, raakt dit regionaal verkeer en buslijn 74. De datum van de afsluiting (17 december) is zeer nabij gezien de huidig datum van 11 december 2026.",
+        "teCheckenBronnen": [
+          "Provincie Noord-Holland",
+          "Connexxion (over de dienstregeling van buslijn 74)"
+        ],
+        "prioriteit": 7
+      },
+      "aiFout": null
+    },
+    {
+      "bronId": "ibabs-collegeberichten",
+      "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
+      "categorie": "lokaal",
+      "titel": "Kennisgeving wethouder De Boer: Beoogde inzet boetegelden EBS",
+      "itemId": "5f53f00d-6cec-4f5a-8513-8394df2e58d5",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/07a186a1-80b9-4366-a604-3c46f5ce06d2",
+      "samenvatting": "Kennisgeving — Doeves - de Boer, M.  — Ter kennisname — gemeente Zaanstad wethouder M. Doeves-de Boer Stadhuisplein 100 1506 MZ Zaandam Postbus 2000 Kennisgeving 1500 GA Zaandam AAN Gemeenteraad DATUM 10 december 2026 Telefoon 14 075 www.zaanstad.nl ONDERWERP Mededeling over de beoogde inzet boetegelden EBS Ter informatie van college aan de gemeenteraad Hierbij ontvangt u • Ter kennisname Een mededeling over de beoogde inzet boetegelden EBS. Het college heeft ingestemd met het ambtelijke voorstel voor de beoogde inzet van de aan Zaanstad beschikbare boetegelden van EBS ter hoogte van € 1.017.625. Deze middelen zijn door de Vervoerregio Amsterdam beschikbaar gesteld als compensatie voor de hinder die reizigers hebben ondervonden als gevolg van de uitvoeringsproblemen binnen de EBS-concessie Zaanstreek- Waterland. Het college beoogt de middelen in te zetten voor vier maatregelen: • een financiële tegemoetkoming voor abonnementhouders (€ 611.925); • de realisatie van een zelfreinigend openbaar toilet bij busstation De Vlinder (€ 150.000); • groene daken op R-net bushokjes (€ 127.850); • bomen bij bushaltes (€ 127.850). De voorgestelde maatregelen worden ingediend bij de Vervoerregio Amsterdam voor subsidieverlening. Zodra de Vervoerregio de subsidieaanvragen heeft goedgekeurd en daarmee voldoende zekerheid bestaat over de uitvoering van de maatregelen, ontvangt de raad een raadsinformatiebrief met meer informatie over de besteding van de middelen. Met vriendelijke groet, M. Doeves-de Boer, wethouder",
+      "gepubliceerdOp": "2026-12-10T00:00:00.000Z",
+      "opgehaaldOp": "2026-12-11T10:50:19.859Z",
+      "documentInhoudOpgehaald": true,
+      "aiBeoordeling": {
+        "oppakbaar": "ja",
+        "gevolgenVoor": "abonnementhouders en reizigers van EBS in Zaanstreek-Waterland",
+        "gevolg": "Abonnementhouders kunnen een financiële tegemoetkoming verwachten als compensatie voor de hinder door uitvoeringsproblemen bij EBS. Daarnaast worden maatregelen genomen zoals een zelfreinigend openbaar toilet bij busstation De Vlinder, groene daken op R-net bushokjes en bomen bij bushaltes.",
+        "invalshoek": "Wat betekent dit voor abonnementshouders en busreizigers van EBS: zij krijgen mogelijk een financiële tegemoetkoming en merken verbeteringen bij bushaltes zoals bij busstation De Vlinder.",
+        "onderbouwing": "Het college heeft ingestemd met het voorstel om boetegelden van EBS (ruim 1 miljoen euro) in te zetten voor onder meer een financiële tegemoetkoming voor abonnementhouders en vier concrete maatregelen rond busvoorzieningen. De plannen worden ingediend bij de Vervoerregio Amsterdam voor subsidie, waarna de raad en het publiek meer horen over de definitieve besteding.",
+        "teCheckenBronnen": [
+          "Vervoerregio Amsterdam",
+          "Gemeente Zaanstad"
+        ],
+        "prioriteit": 7
+      },
+      "aiFout": null
+    },
+    {
+      "bronId": "ibabs-ingekomen-stukken",
+      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
+      "categorie": "lokaal",
+      "titel": "Verzoek aan de gemeenteraad: Huis niet uit kunnen zonder hulpmiddelen",
+      "itemId": "7de29344-ff21-4621-883d-57bd4ddff240",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6ba5eebe-a614-4e8f-8bd7-25eb98fd1865",
+      "samenvatting": "Per e-mail: raadsgriffie@zaanstad.nl Gemeente Zaanstad Raadsgriffie Postbus 2000 1500 GA Zaandam Betreft: Huis niet uit kunnen zonder hulpmiddelen Zaandam, 10 december 2026 Geachte leden van de gemeenteraad, Graag wil ik uw aandacht vragen voor een probleem waar mijn gezin recent mee is geconfronteerd en waarvan ik vermoed dat het steeds vaker zal voorkomen onder huurders van gestapelde woningbouw zonder liftvoorziening. Mijn vrouw heeft als gevolg van een ongeval haar knieschijf gebroken en daarvoor een operatie moeten ondergaan. Tijdens het hersteltraject bleek zij niet in staat om trappen te lopen; wat echter aan het licht kwam, is dat er voor bewoners van appartementen zonder lift geen voorziening beschikbaar is om de trappen zelfstandig te gebruiken. Wanneer een bewoner zonder medische noodsituatie een woning moet verlaten voor bijvoorbeeld een ziekenhuiscontrole, een bezoek aan de huisarts of een andere noodzakelijke afspraken, ontstaat een praktisch probleem: hoe verlaat men veilig de woning als men geen trap kan lopen? Het inschakelen van ambulance of brandweer behoort in dergelijke situaties niet tot de mogelijkheden, aangezien er geen sprake is van een acute medische noodzaak. Een mogelijke oplossing is het gebruik van een evacuatiestoel (Evac Chair), waarmee personen die niet zelfstandig kunnen traplopen veilig via de trap naar beneden kunnen worden begeleid. Tijdens onze zoektocht naar een dergelijke voorziening hebben wij echter moeten constateren dat evacuatiestoelen nergens voor tijdelijk gebruik beschikbaar worden gesteld. Niet via de Wmo, thuiszorgorganisaties, werkgevers, zorgverzekeraars, sociale wijkteams of woningcorporaties. Steeds opnieuw kregen wij hetzelfde antwoord: “Helaas kunnen wij u niet helpen.” Voor veel huishoudens blijft daardoor slechts één mogelijkheid over: zelf een evacuatiestoel aanschaffen. Met aanschafkosten die al snel oplopen tot ruim € 1.100 is dit voor veel mensen financieel niet haalbaar. Het gevolg is dat bewoners noodgedwongen thuis moeten blijven en zelfs belangrijke afspraken, zoals ziekenhuisbezoeken of consulten bij de huisarts, moeten afzeggen omdat zij hun woning simpelweg niet veilig kunnen verlaten. Dit roept een fundamentele vraag op: hoe kan iemand met een tijdelijke mobiliteitsbeperking zijn of haar woning veilig verlaten en vervolgens weer thuiskomen? Door de voortdurende toename van gestapelde woningbouw en de vergrijzing van de Nederlandse bevolking zal dit probleem naar verwachting steeds vaker voorkomen. Bovendien kan iedereen door een operatie, ongeval of ziekte tijdelijk minder mobiel worden. Het gaat dus niet uitsluitend om ouderen of mensen met een blijvende beperking, maar om een situatie waarmee iedere huurder geconfronteerd kan worden. Daarom wil ik de politiek nadrukkelijk verzoeken dit vraagstuk serieus te onderzoeken en na te gaan welke praktische en betaalbare oplossingen mogelijk zijn. Een mogelijke oplossing is om in wooncomplexen zonder lift één of meerdere evacuatiesto",
+      "gepubliceerdOp": "2026-12-09T00:00:00.000Z",
+      "opgehaaldOp": "2026-12-11T10:50:33.380Z",
+      "documentInhoudOpgehaald": true,
+      "aiBeoordeling": {
+        "oppakbaar": "ja",
+        "gevolgenVoor": "huurders in appartementen zonder lift met een tijdelijke mobiliteitsbeperking",
+        "gevolg": "Bewoners kunnen hun woning niet veilig verlaten of betreden omdat er geen tijdelijke hulpmiddelen zoals evacuatiestoelen beschikbaar zijn via Wmo, thuiszorg of woningcorporaties, en aanschaf zelf ruim 1.100 euro kost. Hierdoor moeten zij noodgedwongen thuisblijven en belangrijke afspraken zoals ziekenhuisbezoeken of huisartsbezoeken afzeggen.",
+        "invalshoek": "Wat betekent dit voor huurders in appartementen zonder lift met een tijdelijke mobiliteitsbeperking: je kunt je woning niet uit en moet medische afspraken afzeggen als je geen dure evacuatiestoel van ruim 1.100 euro zelf kunt betalen.",
+        "onderbouwing": "Een inwoner van Zaandam deelt in een brief aan de gemeenteraad dat zijn gezin na een ongeval vastliep doordat er geen tijdelijke evacuatiestoelen beschikbaar zijn voor appartementen zonder lift. Dit leidt ertoe dat mensen met een tijdelijke mobiliteitsbeperking hun huis niet uit kunnen en medische afspraken moeten missen, tenzij ze zelf een stoel van ruim 1.100 euro aanschaffen.",
+        "teCheckenBronnen": [
+          "Gemeente Zaanstad (raadsgriffie)",
+          "Betreffende woningcorporaties in Zaanstad",
+          "Wmo-loket Zaanstad"
+        ],
+        "prioriteit": 6
+      },
+      "aiFout": null
+    }
+  ]
 }
