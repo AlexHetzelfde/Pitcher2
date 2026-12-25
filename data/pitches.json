@@ -1,6 +1,6 @@
 {
-  "gegenereerdOp": "2026-12-24T01:30:07.189Z",
-  "aantalBerichtenTotaal": 100,
+  "gegenereerdOp": "2026-12-25T01:23:09.508Z",
+  "aantalBerichtenTotaal": 97,
   "topPitches": [
     {
       "bronId": "ibabs-ingekomen-stukken",
@@ -11,17 +11,17 @@
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3ad99e1b-a1b6-4604-b839-163f66a24e59",
       "samenvatting": "",
       "gepubliceerdOp": "2026-12-22T00:00:00.000Z",
-      "opgehaaldOp": "2026-12-24T01:16:16.741Z",
+      "opgehaaldOp": "2026-12-25T01:11:41.398Z",
       "documentInhoudOpgehaald": false,
       "aiBeoordeling": {
         "oppakbaar": "ja",
         "gevolgenVoor": "senioren in Zaanstad",
-        "gevolg": "Per 1 januari 2027 wordt de seniorenkorting van 34% afgeschaft, wat financiële gevolgen kan hebben voor ouderen die tot nu toe van deze korting profiteerden.",
-        "invalshoek": "Wat betekent dit voor senioren in Zaanstad: zij verliezen per 1 januari 2027 hun seniorenkorting van 34%.",
-        "onderbouwing": "De titel van het ingekomen stuk meldt expliciet de afschaffing van de 34% seniorenkorting per 1 januari 2027 en een verzoek om heroverweging. Hierdoor is direct duidelijk dat senioren hiermee te maken krijgen.",
+        "gevolg": "Senioren verliezen per 1 januari 2027 de seniorenkorting van 34 procent.",
+        "invalshoek": "Wat betekent dit voor senioren in Zaanstad: per 1 januari 2027 vervalt de seniorenkorting van 34%.",
+        "onderbouwing": "Uit de titel blijkt dat de 34% seniorenkorting wordt afgeschaft per 1 januari 2027, wat direct financiële gevolgen heeft voor senioren.",
         "teCheckenBronnen": [
-          "Gemeente Zaanstad (iBabs - Ingekomen stukken)",
-          "Betrokken seniorenorganisaties of indieners van het stuk"
+          "Gemeente Zaanstad",
+          "Ingekomen stukken iBabs"
         ],
         "prioriteit": 9
       },
@@ -36,19 +36,42 @@
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/0e26553d-8e25-42a2-aa89-b281f94d198b",
       "samenvatting": "1 Harmsen, Sharine Van: @gmail.com> Verzonden: donderdag 17 december 2026 15:27 Aan: info@vervoerregio.nl; info@dova.nu CC: Mailbox Raadsgriffie Onderwerp: Verzoek tot heroverweging afschaffing leeftijdskorting openbaar vervoer voor 65- plussers Categorieën: Ingekomen stukken Geachte bestuurders, Met verbazing heb ik kennisgenomen van het besluit om per 1 januari 2027 de landelijke leeftijdskorting van 34% voor 65-plussers in bus, tram en metro af te schaffen. Ik vind dit een onwenselijke ontwikkeling, die vooral ouderen treft die voor hun dagelijkse mobiliteit afhankelijk zijn van het openbaar vervoer. Niet iedere oudere beschikt over een auto, kan fietsen of heeft de financiële ruimte om hogere vervoerskosten zonder problemen op te vangen. Voor veel ouderen is de bus geen luxe, maar een noodzakelijke voorziening om zelfstandig boodschappen te doen, medische afspraken bij te wonen, familie en vrienden te bezoeken en maatschappelijk actief te blijven. Het argument dat de beschikbare middelen anders moeten worden ingezet om het openbaar vervoer betaalbaar en beschikbaar te houden, neemt niet weg dat deze maatregel voor een specifieke groep reizigers een directe kostenverhoging betekent. Bovendien dreigt een groep ouderen tussen wal en schip te vallen. Mensen met een inkomen net boven de grenzen van gemeentelijke minimaregelingen komen niet in aanmerking voor inkomensafhankelijke ondersteuning, maar zijn niet noodzakelijkerwijs financieel ruim bedeeld. Een vergelijking met Israël Ik wil hierbij ook wijzen op een opmerkelijk verschil met Israël. Israël heeft ervoor gekozen om inwoners vanaf 67 jaar gratis gebruik te laten maken van het openbaar vervoer. Dat geldt als algemene seniorenvoorziening en is niet afhankelijk van inkomen of vermogen. Zelfs met de aanzienlijke financiële lasten waarmee Israël wordt geconfronteerd vanwege de noodzakelijke verdediging van het land, is ervoor gekozen ouderen deze mobiliteitsvoorziening te bieden. U ontvangt niet vaak e-mail van gmail.com. Ontdek waarom dit belangrijk is Waarschuwing!: Deze e-mail is afkomstig van buiten onze organisatie. Wees extra voorzichtig met linkjes en bijlagen. Zeker als je de afzender niet herkent. 2 Waarom wordt in Nederland juist een bestaande tegemoetkoming voor ouderen afgeschaft, zonder dat daar een gelijkwaardig en algemeen toegankelijk alternatief tegenover staat? Mijn verzoek Ik verzoek u daarom: 1. Het besluit tot afschaffing van de landelijke leeftijdskorting te heroverwegen. 2. Te onderzoeken of de bestaande korting van 34% behouden kan blijven. 3. Indien behoud niet mogelijk blijkt, een algemene seniorenregeling in te voeren die niet afhankelijk is van inkomen of vermogen. 4. De gevolgen van deze maatregel voor ouderen die afhankelijk zijn van het openbaar vervoer daadwerkelijk in kaart te brengen. 5. Ouderen en belangenorganisaties bij de verdere besluitvorming te betrekken 6. Aan de Raadsgriffie deze e-mail aan alle fracties door te sturen en mij dat te bevestigen . Het ku",
       "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
-      "opgehaaldOp": "2026-12-24T01:16:16.741Z",
+      "opgehaaldOp": "2026-12-25T01:11:41.398Z",
       "documentInhoudOpgehaald": true,
       "aiBeoordeling": {
         "oppakbaar": "ja",
-        "gevolgenVoor": "65-plussers in bus, tram en metro",
-        "gevolg": "Per 1 januari 2027 wordt de landelijke leeftijdskorting van 34% voor 65-plussers afgeschaft, wat leidt tot hogere vervoerskosten voor ouderen die afhankelijk zijn van het openbaar vervoer.",
-        "invalshoek": "Wat betekent dit voor 65-plussers: door het afschaffen van de leeftijdskorting van 34% betalen zij vanaf 1 januari 2027 meer voor hun reizen met bus, tram en metro.",
-        "onderbouwing": "In het ingekomen stuk wordt gesteld dat het besluit om per 1 januari 2027 de landelijke leeftijdskorting van 34% voor 65-plussers af te schaffen een directe kostenverhoging betekent voor deze specifieke groep reizigers.",
+        "gevolgenVoor": "65-plussers die gebruikmaken van bus, tram en metro",
+        "gevolg": "Per 1 januari 2027 wordt de landelijke leeftijdskorting van 34% voor 65-plussers in het openbaar vervoer afgeschaft, wat leidt tot hogere reiskosten voor deze groep.",
+        "invalshoek": "Wat betekent dit voor 65-plussers in Zaanstreek-Waterland: zij betalen vanaf 1 januari 2027 mogelijk meer voor bus, tram en metro doordat de leeftijdskorting van 34% wordt afgeschaft.",
+        "onderbouwing": "In het ingekomen stuk wordt gesteld dat het besluit is genomen om per 1 januari 2027 de landelijke leeftijdskorting van 34% voor 65-plussers af te schaffen, wat volgens de afzender leidt tot een directe kostenverhoging voor ouderen die afhankelijk zijn van het openbaar vervoer.",
         "teCheckenBronnen": [
           "Vervoerregio Amsterdam",
           "DOVA"
         ],
-        "prioriteit": 8
+        "prioriteit": 9
+      },
+      "aiFout": null
+    },
+    {
+      "bronId": "zaanstad-hoorzittingen",
+      "bronNaam": "zaanstad-hoorzittingen",
+      "categorie": "lokaal",
+      "titel": "2027-01-05 Dinsdag 5 januari 2027 om 17:15 uur - Spoedeisende bestuursdwang sluiting berging Badhuisstraat 13 a 12 te Koog aan de Zaan. - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
+      "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366809",
+      "samenvatting": "2027-01-05 Dinsdag 5 januari 2027 om 17:15 uur - Spoedeisende bestuursdwang sluiting berging Badhuisstraat 13 a 12 te Koog aan de Zaan. - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam Kenmerken Naam2027-01-05 Dinsdag 5 januari 2027 om 17:15 uur - Spoedeisende bestuursdwang sluiting berging Badhuisstraat 13 a 12 te Koog aan de Zaan. - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam RegistratieOpenbare hoorzittingen OmschrijvingEen hoorzitting zal plaatsvinden over een bezwaarschrift tegen de door burgemeester van de gemeente Zaanstad genomen besluit spoedeisende bestuursdwang 10768331 sluiting berging Badhuisstraat 13 a 12 te Koog aan de Zaan. Hoorzitting over het bezwaarschrift tegen het besluit van de burgemeester van gemeente Zaanstad tot sluiting van een berging aan de Badhuisstraat 13a-12 in Koog aan de Zaan voor de duur van negen maanden. In het bezwaarschrift wordt onder meer aangevoerd dat de sluiting onterecht is en wordt verzocht om het besluit nader te motivering met in achtneming van de aangevoerde situatie. Indien u als toehoorder aanwezig wilt zijn, verzoeken wij u dit tot uiterlijk één dag voor de hoorzitting aan te geven via juridischezaken@zaanstad.nl",
+      "gepubliceerdOp": "2027-01-05T00:00:00.000Z",
+      "opgehaaldOp": "2026-12-25T01:12:16.865Z",
+      "aiBeoordeling": {
+        "oppakbaar": "ja",
+        "gevolgenVoor": "omwonenden en betrokkene bij berging Badhuisstraat 13a-12 in Koog aan de Zaan",
+        "gevolg": "De berging wordt mogelijk voor de duur van negen maanden gesloten op basis van een besluit tot spoedeisende bestuursdwang, waarover een openbare hoorzitting plaatsvindt.",
+        "invalshoek": "Wat betekent dit voor omwonenden en de betrokkene: de sluiting van een berging aan de Badhuisstraat voor negen maanden wordt in een hoorzitting besproken naar aanleiding van een bezwaar.",
+        "onderbouwing": "Het bericht kondigt een openbare hoorzitting aan over een bezwaarschrift tegen het besluit van de burgemeester om een berging aan de Badhuisstraat 13a-12 in Koog aan de Zaan voor negen maanden te sluiten.",
+        "teCheckenBronnen": [
+          "Gemeente Zaanstad",
+          "Juridische Zaken Zaanstad"
+        ],
+        "prioriteit": 6
       },
       "aiFout": null
     }

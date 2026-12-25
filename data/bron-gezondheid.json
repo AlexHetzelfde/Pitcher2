@@ -1,128 +1,128 @@
 {
   "zaansche-molen": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 123,
-    "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 0,
-    "opeenvolgendGeenBinnenVenster": 36
-  },
-  "ibabs-collegeberichten": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 0,
-    "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 1,
-    "opeenvolgendGeenBinnenVenster": 1
-  },
-  "ibabs-ingekomen-stukken": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 8,
-    "binnenVenster": 8,
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 124,
+    "binnenVenster": 1,
     "opeenvolgendGeenBerichten": 0,
     "opeenvolgendGeenBinnenVenster": 0
   },
-  "ovo-zaanstad": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 10,
-    "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 0,
-    "opeenvolgendGeenBinnenVenster": 85
-  },
-  "blaise-pascal-college": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
+  "ibabs-collegeberichten": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
     "gevonden": 0,
     "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 62,
-    "opeenvolgendGeenBinnenVenster": 85
+    "opeenvolgendGeenBerichten": 2,
+    "opeenvolgendGeenBinnenVenster": 2
   },
-  "pascal-zuid": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 1,
-    "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 0,
-    "opeenvolgendGeenBinnenVenster": 85
-  },
-  "zaans-museum": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 10,
-    "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 0,
-    "opeenvolgendGeenBinnenVenster": 85
-  },
-  "zaanse-schans": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 0,
-    "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 35,
-    "opeenvolgendGeenBinnenVenster": 85
-  },
-  "hhnk-actueel": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 0,
-    "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 1,
-    "opeenvolgendGeenBinnenVenster": 85
-  },
-  "nh-actueel": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 15,
+  "ibabs-ingekomen-stukken": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 7,
     "binnenVenster": 7,
     "opeenvolgendGeenBerichten": 0,
     "opeenvolgendGeenBinnenVenster": 0
   },
+  "ovo-zaanstad": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 10,
+    "binnenVenster": 0,
+    "opeenvolgendGeenBerichten": 0,
+    "opeenvolgendGeenBinnenVenster": 86
+  },
+  "blaise-pascal-college": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 0,
+    "binnenVenster": 0,
+    "opeenvolgendGeenBerichten": 63,
+    "opeenvolgendGeenBinnenVenster": 86
+  },
+  "pascal-zuid": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 1,
+    "binnenVenster": 0,
+    "opeenvolgendGeenBerichten": 0,
+    "opeenvolgendGeenBinnenVenster": 86
+  },
+  "zaans-museum": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 10,
+    "binnenVenster": 0,
+    "opeenvolgendGeenBerichten": 0,
+    "opeenvolgendGeenBinnenVenster": 86
+  },
+  "zaanse-schans": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 0,
+    "binnenVenster": 0,
+    "opeenvolgendGeenBerichten": 36,
+    "opeenvolgendGeenBinnenVenster": 86
+  },
+  "hhnk-actueel": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 0,
+    "binnenVenster": 0,
+    "opeenvolgendGeenBerichten": 2,
+    "opeenvolgendGeenBinnenVenster": 86
+  },
+  "nh-actueel": {
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 15,
+    "binnenVenster": 6,
+    "opeenvolgendGeenBerichten": 0,
+    "opeenvolgendGeenBinnenVenster": 0
+  },
   "nh-cultuur": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
     "gevonden": 3,
     "binnenVenster": 0,
     "opeenvolgendGeenBerichten": 0,
-    "opeenvolgendGeenBinnenVenster": 4
+    "opeenvolgendGeenBinnenVenster": 5
   },
   "zaanstad-hoorzittingen": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
     "gevonden": 16,
     "binnenVenster": 1,
     "opeenvolgendGeenBerichten": 0,
     "opeenvolgendGeenBinnenVenster": 0
   },
   "zaandijk-leeft": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
     "gevonden": 10,
     "binnenVenster": 1,
     "opeenvolgendGeenBerichten": 0,
     "opeenvolgendGeenBinnenVenster": 0
   },
   "OmgevingsdienstNHN": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
     "gevonden": 7,
     "binnenVenster": 0,
     "opeenvolgendGeenBerichten": 0,
-    "opeenvolgendGeenBinnenVenster": 24
+    "opeenvolgendGeenBinnenVenster": 25
   },
   "omgevingsdienstnoordzeekanaal": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
     "gevonden": 10,
-    "binnenVenster": 0,
+    "binnenVenster": 1,
     "opeenvolgendGeenBerichten": 0,
-    "opeenvolgendGeenBinnenVenster": 8
+    "opeenvolgendGeenBinnenVenster": 0
   },
   "zaans-cultuur-huis": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
     "gevonden": 37,
     "binnenVenster": 9,
     "opeenvolgendGeenBerichten": 0,
     "opeenvolgendGeenBinnenVenster": 0
   },
   "WaarheenAgenda": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
-    "gevonden": 84,
-    "binnenVenster": 74,
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
+    "gevonden": 72,
+    "binnenVenster": 71,
     "opeenvolgendGeenBerichten": 0,
     "opeenvolgendGeenBinnenVenster": 0
   },
   "hhnk": {
-    "laatsteRun": "2026-12-24T01:17:08.329Z",
+    "laatsteRun": "2026-12-25T01:12:32.190Z",
     "gevonden": 0,
     "binnenVenster": 0,
-    "opeenvolgendGeenBerichten": 1,
-    "opeenvolgendGeenBinnenVenster": 1
+    "opeenvolgendGeenBerichten": 2,
+    "opeenvolgendGeenBinnenVenster": 2
   }
 }
